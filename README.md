@@ -12,6 +12,8 @@ Internal deployment
 
 ---
 
+![DesignFlow](cover.webp)
+
 ## Overview
 
 DesignFlow runs a design department's order queue fairly and visibly: first in, first out - unless an admin approves a priority jump.
@@ -30,8 +32,6 @@ Google Apps Script - Google Sheets - HTML/CSS/JS
 ## My role
 
 Designed with the design team and built end to end; iterated from real daily use.
-
-<!-- Screenshots: add an images/ folder and reference them here. Blur client/internal data before publishing. -->
 
 ---
 
